@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZKDotNetTrainingBatch3.ConsoleApp", "ZKDotNetTrainingBatch3.ConsoleApp\ZKDotNetTrainingBatch3.ConsoleApp.csproj", "{AC93F603-278E-4977-90FF-5649C36C33D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC93F603-278E-4977-90FF-5649C36C33D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC93F603-278E-4977-90FF-5649C36C33D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC93F603-278E-4977-90FF-5649C36C33D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC93F603-278E-4977-90FF-5649C36C33D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {24D76F19-93BA-4044-AA84-284AF8B1AA19}
+	EndGlobalSection
+EndGlobal
